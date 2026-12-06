@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Pueblito Bakery &amp; Restaurant — Colombia en Tampa</title>
+<meta name="theme-color" content="#214E33">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://mipueblitorestaurantandbakery.com/">
+<meta property="og:title" content="Mi Pueblito Bakery & Restaurant — Un pedacito de Colombia en Tampa">
+<meta property="og:description" content="Bandeja paisa, calentado, pan bono calientico y desayunos desde las 6 AM. 5802 N Armenia Ave, Tampa.">
+<meta property="og:image" content="imgs/hero-interior-vitrinas.webp">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Panadería y restaurante colombiano en Tampa: bandeja paisa, calentado, pan bono, buñuelos y desayunos desde las 6 AM. 5802 N Armenia Ave.">
+<style>
+:root{
+  --crema:#FFF8EC; --crema2:#FDF0D5; --verde:#214E33; --verde2:#173A26;
+  --rojo:#C1272D; --tinta:#2B2118; --amarillo:#F2C230; --azul:#2B4C9B;
+  --espacio-seccion:64px; --espacio-bloque:32px; --espacio-tarjeta:20px; --espacio-control:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:'Bricolage Grotesque','Arial Black',sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;letter-spacing:-.01em;text-transform:none}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.tricolor{height:8px;background:linear-gradient(90deg,var(--amarillo) 0 50%,var(--azul) 50% 75%,var(--rojo) 75% 100%)}
+header{position:sticky;top:0;background:var(--crema);border-bottom:1px solid #EADFC6;z-index:10}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;min-height:64px}
+.marca{font-family:'Bricolage Grotesque','Arial Black',sans-serif;font-weight:800;font-size:1.35rem;color:var(--verde);text-decoration:none;line-height:1.1}
+.marca small{display:block;font-family:'Manrope',sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta)}
+nav{display:flex;gap:18px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;min-height:44px;display:flex;align-items:center}
+.lang{border:2px solid var(--verde);background:transparent;color:var(--verde);border-radius:4px;padding:8px 14px;font-weight:700;cursor:pointer;min-height:44px}
+.btn{border-radius:4px;display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:4px;font-weight:800;text-decoration:none;font-size:1rem}
+.btn-rojo{background:var(--rojo);color:#fff}
+.btn-borde{border:2px solid var(--verde);color:var(--verde);background:transparent}
+.hero{padding:48px 0 var(--espacio-seccion)}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:32px}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--amarillo)}
+.hero h1{font-size:2.6rem;color:#FFF3D6;margin:12px 0 16px}
+.hero h1 em{color:var(--amarillo);font-style:normal}
+.hero p{max-width:34em;margin-bottom:20px}
+.nota-google{background:#0F2A1B;color:var(--crema);border:2px solid var(--amarillo);border-radius:4px;padding:14px 18px;margin-bottom:24px;font-size:.98rem}
+.nota-google strong{color:var(--amarillo)}
+.acciones{display:flex;gap:12px;flex-wrap:wrap}
+.hero-foto{border:6px solid var(--verde);border-radius:4px;overflow:hidden}
+.hero-foto img{width:100%;height:100%;object-fit:cover}
+.hero-mini{display:flex;gap:12px;margin-top:12px}.hero-mini img{flex:1 1 0;min-width:0}
+.hero-mini img{border-radius:4px;height:150px;width:100%;object-fit:cover}
+section{padding:var(--espacio-seccion) 0}
+.banda-verde{background:var(--verde);color:var(--crema)}
+.banda-verde h2{color:#fff}
+h2{font-size:2rem;color:var(--verde2);margin-bottom:8px}
+.sub{max-width:38em;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:1fr;gap:20px}
+.tarjeta{background:#fff;border:3px solid var(--verde);border-radius:4px;overflow:hidden}
+.tarjeta img{height:200px;width:100%;object-fit:cover}
+.tarjeta .cuerpo{padding:var(--espacio-tarjeta)}
+.tarjeta h3{font-size:1.3rem;color:var(--verde2)}
+.precio{font-weight:800;color:var(--verde);font-size:1.15rem;margin-top:6px;font-variant-numeric:tabular-nums}
+.votos{font-size:.88rem;opacity:.85}
+.carta{columns:1;gap:40px}
+.carta h3{color:var(--verde);font-size:1.35rem;margin:22px 0 8px;break-after:avoid}
+.carta li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dotted #D8C9A3;font-variant-numeric:tabular-nums}
+.carta li span:last-child{font-weight:700;white-space:nowrap}
+.fuente{font-size:.9rem;margin-top:20px;opacity:.85}
+.galeria{display:flex;flex-wrap:wrap;gap:12px}.galeria img{flex:1 1 40%;min-width:0}
+.galeria img{border-radius:4px;height:180px;width:100%;object-fit:cover}
+.resena{background:#fff;border:1px solid #EADFC6;border-radius:4px;padding:var(--espacio-tarjeta)}
+.resena .estrellas{color:#B97F06;font-weight:800;letter-spacing:2px}
+.resena p{margin:10px 0}
+.resena footer{font-weight:700;color:var(--verde)}
+.visita{display:grid;grid-template-columns:1fr;gap:28px}
+table{border-collapse:collapse;width:100%}
+td{padding:8px 0;border-bottom:1px solid #EADFC6}
+td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+footer.site{background:var(--verde2);color:var(--crema);padding:40px 0}
+footer.site a{color:var(--crema)}
+.pie-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:.92rem}
+@media(min-width:768px){
+  .hero-grid{grid-template-columns:1fr 1fr;align-items:center}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .carta{columns:2}
+  .galeria img{flex-basis:20%}
+  .visita{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:3.4rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+
+.barra-progreso{position:fixed;top:0;left:0;height:5px;width:0;background:linear-gradient(90deg,var(--amarillo) 0 50%,var(--azul) 50% 75%,var(--rojo) 75% 100%);z-index:50}
+.barra-acciones{position:fixed;left:0;right:0;bottom:0;background:var(--verde2);display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:40}
+.barra-acciones a{flex:1;text-align:center;padding:12px 6px;font-weight:800;text-decoration:none;border-radius:4px;background:#FFF3D6;color:var(--verde2);min-height:48px;display:flex;align-items:center;justify-content:center}
+.barra-acciones a.principal{background:var(--rojo);color:#fff}
+@media(min-width:768px){.barra-acciones{display:none}}
+body{padding-bottom:72px}@media(min-width:768px){body{padding-bottom:0}}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+.barra-antojos{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 14px;scrollbar-width:thin}
+.barra-antojos span{flex:0 0 auto;background:#fff;border:2px solid var(--verde);border-radius:4px;padding:10px 14px;font-weight:700;white-space:nowrap}
+.barra-antojos b{color:var(--rojo)}
+.tocable{position:relative;border:4px solid var(--verde);border-radius:4px;overflow:hidden}
+.tocable img{width:100%;height:auto}
+.punto{position:absolute;width:46px;height:46px;border-radius:50%;border:3px solid #fff;background:var(--rojo);color:#fff;font-weight:800;font-size:1.15rem;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.punto.activo{background:var(--amarillo);color:var(--verde2)}
+.ficha-tocable{margin-top:14px;background:#fff;border:3px solid var(--verde);border-radius:4px;padding:18px}
+.ficha-tocable h3{color:var(--verde2);font-size:1.4rem}
+.visor img.principal-vista{width:100%;height:340px;object-fit:cover;border:4px solid var(--verde);border-radius:4px}
+.visor .vistas{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.visor .vistas button{border:3px solid transparent;background:none;padding:0;cursor:pointer;border-radius:4px}
+.visor .vistas button.activo{border-color:var(--rojo)}
+.visor .vistas img{width:104px;height:72px;object-fit:cover;border-radius:4px;display:block}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Mi Pueblito Bakery & Restaurant","servesCuisine":"Colombiana","telephone":"+1-813-874-0770","address":{"@type":"PostalAddress","streetAddress":"5802 N Armenia Ave","addressLocality":"Tampa","addressRegion":"FL","postalCode":"33603","addressCountry":"US"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"2026"},"openingHours":["Mo-Th 06:00-20:00","Fr-Sa 06:00-21:00","Su 06:00-20:00"],"priceRange":"$"}
+</script>
+</head>
+<body>
+<div class="barra-progreso" id="barraProgreso"></div>
+<script>document.documentElement.classList.add("js")</script>
+<a href="#contenido" style="position:absolute;left:-9999px" onfocus="this.style.left='8px'" onblur="this.style.left='-9999px'">Saltar al contenido</a>
+<div class="tricolor"></div>
+<header><div class="wrap bar">
+  <a class="marca" href="#">Mi Pueblito<small data-es="Bakery &amp; Restaurant · Tampa" data-en="Bakery &amp; Restaurant · Tampa">Bakery &amp; Restaurant · Tampa</small></a>
+  <nav>
+    <a href="#menu" data-es="Menú" data-en="Menu">Menú</a>
+    <a href="#panaderia" data-es="Panadería" data-en="Bakery">Panadería</a>
+    <a href="#visita" data-es="Visítanos" data-en="Visit us">Visítanos</a>
+    <button class="lang" onclick="toggleLang()" id="langBtn">EN</button>
+  </nav>
+</div></header>
+
+<main id="contenido">
+<section class="hero" style="background:var(--verde2);color:var(--crema)"><div class="wrap hero-grid">
+  <div>
+    <p class="eyebrow" data-es="Panadería y restaurante colombiano" data-en="Colombian bakery &amp; restaurant">Panadería y restaurante colombiano</p>
+    <h1 data-es="Un pedacito de Colombia en la bahía de Tampa" data-en="A little piece of Colombia in Tampa Bay">Un pedacito de Colombia en la bahía de Tampa</h1>
+    <p data-es="Bandeja paisa bien cargada, calentado como el de la casa, pan bono calientico y chocolate espumoso desde las 6 de la mañana. Porciones grandes, ambiente familiar y sabor que abraza el alma." data-en="A generous bandeja paisa, homemade calentado, warm pan bono and frothy hot chocolate from 6 in the morning. Big portions, family atmosphere and flavor that hugs the soul.">Bandeja paisa bien cargada, calentado como el de la casa, pan bono calientico y chocolate espumoso desde las 6 de la mañana. Porciones grandes, ambiente familiar y sabor que abraza el alma.</p>
+    <div class="nota-google" data-es="★ 4.6 en Google · más de 2,000 reseñas de clientes reales" data-en="★ 4.6 on Google · over 2,000 real customer reviews"><strong>★ 4.6 en Google</strong> · más de 2,000 reseñas de clientes reales</div>
+    <div class="acciones">
+      <a class="btn btn-rojo" href="https://mesaready.newageprosystem.com/" data-es="Pedir en línea" data-en="Order online">Pedir en línea</a>
+      <a class="btn btn-borde" style="border-color:#FFF3D6;color:#FFF3D6" href="tel:+18138740770" data-es="Llamar · (813) 874-0770" data-en="Call · (813) 874-0770">Llamar · (813) 874-0770</a>
+    </div>
+  </div>
+  <div>
+    <div class="hero-foto"><img src="imgs/hero-interior-vitrinas.webp" alt="Interior de Mi Pueblito con sus vitrinas de panadería y el mapa de Colombia"></div>
+    <div class="hero-mini">
+      <img loading="lazy" src="imgs/rotulo-logo.webp" alt="Rótulo de madera con el logo de Mi Pueblito">
+      <img loading="lazy" src="imgs/exterior-dia.webp" alt="Fachada de Mi Pueblito en N Armenia Ave">
+    </div>
+  </div>
+</div></section>
+<section style="padding:28px 0 8px"><div class="wrap">
+<p class="eyebrow" style="color:var(--verde)" data-es="Barra de antojos · recién hechos" data-en="Cravings bar · freshly made">Barra de antojos · recién hechos</p>
+<div class="barra-antojos" style="margin-top:12px">
+<span>Empanadas de Carne · <b>$2.90</b></span><span>Pan Bono · <b>$2.25</b></span><span>Buñuelo · <b>$2.25</b></span><span>Arepa de Choclo con Queso · <b>$8.11</b></span><span>Chicharrón con Arepa · <b>$8.12</b></span><span>Chorizo con Arepa · <b>$6.95</b></span><span>Pastel Guava &amp; Cheese · <b>$4.49</b></span><span>Café con Leche · <b>$2.99</b></span>
+</div></div></section>
+<section class="reveal"><div class="wrap">
+<h2 data-es="Toca la mesa y descubre el antojo" data-en="Tap the table and find your craving">Toca la mesa y descubre el antojo</h2>
+<p class="sub" data-es="Una mesa real de Mi Pueblito: toca cada punto y mira qué es y cuánto cuesta." data-en="A real Mi Pueblito table: tap each dot to see what it is and what it costs.">Una mesa real de Mi Pueblito: toca cada punto y mira qué es y cuánto cuesta.</p>
+<div class="tocable">
+<img src="imgs/platos-colombianos-mesa.webp" alt="Mesa con varios platos colombianos de Mi Pueblito">
+<button class="punto activo" style="left:16%;top:38%" onclick="verPlato(this,'Bandeja Paisa','$21.46','El plato insignia: arroz, frijoles, carne, chicharrón, maduro, huevo y arepa. El #1 de la casa.')" aria-label="Bandeja Paisa">1</button>
+<button class="punto" style="left:52%;top:22%" onclick="verPlato(this,'Picada Mixta para 2','$26.11','La que lo tiene TODO: para compartir en familia o con amigos.')" aria-label="Picada Mixta">2</button>
+<button class="punto" style="left:78%;top:52%" onclick="verPlato(this,'Caldo de Costilla','$16.24','Con arroz, maduro y arepa. 81% de aprobación en Uber Eats.')" aria-label="Caldo de Costilla">3</button>
+</div>
+<div class="ficha-tocable"><h3 id="platoNombre">Bandeja Paisa · <span id="platoPrecio">$21.46</span></h3><p id="platoTexto">El plato insignia: arroz, frijoles, carne, chicharrón, maduro, huevo y arepa. El #1 de la casa.</p></div>
+</div></section>
+
+
+<div class="tricolor"></div>
+
+<section id="menu"><div class="wrap">
+  <h2 data-es="Los que más piden" data-en="Most ordered">Los que más piden</h2>
+  <p class="sub" data-es="Los favoritos de la casa, con el precio que hoy paga un cliente en línea." data-en="House favorites, at the price an online customer pays today.">Los favoritos de la casa, con el precio que hoy paga un cliente en línea.</p>
+  <div class="grid">
+    <article class="tarjeta"><img loading="lazy" src="imgs/plato-bandeja.webp" alt="Bandeja paisa"><div class="cuerpo"><h3 data-es="Bandeja Paisa" data-en="Bandeja Paisa">Bandeja Paisa</h3><p data-es="El plato insignia: arroz, frijoles, carne, chicharrón, maduro, huevo y arepa." data-en="The signature platter: rice, beans, beef, pork belly, sweet plantain, egg and arepa.">El plato insignia: arroz, frijoles, carne, chicharrón, maduro, huevo y arepa.</p><p class="precio">$21.46</p><p class="votos" data-es="El #1 de la casa · 89% de aprobación (291 votos en Uber Eats)" data-en="#1 in the house · 89% approval (291 votes on Uber Eats)">El #1 de la casa · 89% de aprobación (291 votos en Uber Eats)</p></div></article>
+    <article class="tarjeta"><img loading="lazy" src="imgs/plato-caldo-costilla.webp" alt="Caldo de costilla"><div class="cuerpo"><h3 data-es="Caldo de Costilla" data-en="Beef Rib Soup">Caldo de Costilla</h3><p data-es="Con arroz, maduro y arepa. El desayuno que levanta a cualquiera." data-en="With rice, sweet plantain and arepa. The breakfast that gets anyone going.">Con arroz, maduro y arepa. El desayuno que levanta a cualquiera.</p><p class="precio">$16.24</p><p class="votos" data-es="81% de aprobación (114 votos en Uber Eats)" data-en="81% approval (114 votes on Uber Eats)">81% de aprobación (114 votos en Uber Eats)</p></div></article>
+    <article class="tarjeta"><img loading="lazy" src="imgs/desayuno-huevos-pericos.webp" alt="Desayuno con huevos pericos"><div class="cuerpo"><h3 data-es="Calentado con Huevos Pericos" data-en="Calentado with Perico Eggs">Calentado con Huevos Pericos</h3><p data-es="Con carne, arepa y queso: el desayuno de campeones de la casa." data-en="With beef, arepa and cheese: the house breakfast of champions.">Con carne, arepa y queso: el desayuno de campeones de la casa.</p><p class="precio">$17.98</p><p class="votos" data-es="88% de aprobación (34 votos en Uber Eats)" data-en="88% approval (34 votes on Uber Eats)">88% de aprobación (34 votos en Uber Eats)</p></div></article>
+    <article class="tarjeta"><img loading="lazy" src="imgs/plato-picada.webp" alt="Picada colombiana"><div class="cuerpo"><h3 data-es="Picada Mixta para 2" data-en="Mixed Picada for 2">Picada Mixta para 2</h3><p data-es="La que lo tiene TODO: para compartir en familia o con amigos." data-en="The one that has EVERYTHING: made for sharing with family or friends.">La que lo tiene TODO: para compartir en familia o con amigos.</p><p class="precio">$26.11</p></div></article>
+    <article class="tarjeta"><img loading="lazy" src="imgs/plato-chicharron-arepa.webp" alt="Chicharrón con arepa"><div class="cuerpo"><h3 data-es="Chicharrón con Arepa" data-en="Pork Belly with Arepa">Chicharrón con Arepa</h3><p data-es="Antojito bien calientico, recién hecho." data-en="A warm little craving, freshly made.">Antojito bien calientico, recién hecho.</p><p class="precio">$8.12</p></div></article>
+    <article class="tarjeta"><img loading="lazy" src="imgs/platos-colombianos-mesa.webp" alt="Mesa con varios platos colombianos"><div class="cuerpo"><h3 data-es="Parrillada Mi Pueblito" data-en="Mi Pueblito Grill Platter">Parrillada Mi Pueblito</h3><p data-es="La verdadera experiencia colombiana a la parrilla. ¿A quién invitarías?" data-en="The true Colombian grill experience. Who would you invite?">La verdadera experiencia colombiana a la parrilla. ¿A quién invitarías?</p><p class="precio">$33.65</p></div></article>
+  </div>
+</div></section>
+
+<section id="panaderia" style="background:var(--azul);color:#fff"><div class="wrap">
+  <h2 data-es="Panadería calientica, todo el día" data-en="Warm bakery, all day long">Panadería calientica, todo el día</h2>
+  <p class="sub" data-es="Pan bono, buñuelos, pastel de guayaba con queso y café con leche. Como en la tierrita." data-en="Pan bono, buñuelos, guava and cheese pastry and café con leche. Just like back home.">Pan bono, buñuelos, pastel de guayaba con queso y café con leche. Como en la tierrita.</p>
+  <div class="galeria">
+    <img loading="lazy" src="imgs/vitrina-panaderia-1.webp" alt="Vitrina de panes de Mi Pueblito">
+    <img loading="lazy" src="imgs/panaderia-bandeja-pasteles.webp" alt="Bandeja de pasteles y postres">
+    <img loading="lazy" src="imgs/vitrina-postres.webp" alt="Vitrina de postres">
+    <img loading="lazy" src="imgs/interior-vitrinas-3.webp" alt="Vitrinas refrigeradas con productos horneados">
+  </div>
+  <div class="carta" style="margin-top:28px;color:var(--crema)">
+    <ul>
+      <li><span>Pan Bono</span><span>$2.25</span></li>
+      <li><span data-es="Buñuelo" data-en="Buñuelo">Buñuelo</span><span>$2.25</span></li>
+      <li><span data-es="Empanadas de Carne" data-en="Beef Empanadas">Empanadas de Carne</span><span>$2.90</span></li>
+      <li><span>Pastel Guava &amp; Cheese</span><span>$4.49</span></li>
+      <li><span data-es="Arepa de Choclo con Queso" data-en="Sweet Corn Arepa with Cheese">Arepa de Choclo con Queso</span><span>$8.11</span></li>
+      <li><span data-es="Café con Leche Mediano" data-en="Medium Café con Leche">Café con Leche Mediano</span><span>$2.99</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-es="La carta completa" data-en="The full menu">La carta completa</h2>
+  <p class="sub" data-es="Desayunos, platos típicos, mariscos y la sopa del día. Precios de plataforma en línea (Uber Eats, diciembre 2026); en el local pueden variar." data-en="Breakfasts, typical dishes, seafood and the soup of the day. Online platform prices (Uber Eats, December 2026); in-store prices may vary.">Desayunos, platos típicos, mariscos y la sopa del día. Precios de plataforma en línea (Uber Eats, diciembre 2026); en el local pueden variar.</p>
+  <div class="carta">
+    <h3 data-es="Platos típicos" data-en="Typical dishes">Platos típicos</h3>
+    <ul>
+      <li><span>Bandeja Montañera</span><span>$22.62</span></li>
+      <li><span data-es="Carne Asada" data-en="Grilled Steak">Carne Asada</span><span>$19.14</span></li>
+      <li><span data-es="Arroz con Pollo" data-en="Chicken Rice">Arroz con Pollo</span><span>$20.30</span></li>
+      <li><span data-es="Cazuela de Frijoles" data-en="Bean Casserole">Cazuela de Frijoles</span><span>$17.98</span></li>
+      <li><span>Churrasco (14 oz)</span><span>$27.85</span></li>
+      <li><span data-es="Sobrebarriga a la Criolla" data-en="Flank Steak Creole Style">Sobrebarriga a la Criolla</span><span>$25.53</span></li>
+    </ul>
+    <h3 data-es="Desayunos" data-en="Breakfast">Desayunos</h3>
+    <ul>
+      <li><span data-es="Huevos Pericos con Arepa y Queso" data-en="Perico Eggs with Arepa and Cheese">Huevos Pericos con Arepa y Queso</span><span>$13.33</span></li>
+      <li><span data-es="Calentado con Chicharrón, Arepa y Queso" data-en="Calentado with Pork Belly, Arepa and Cheese">Calentado con Chicharrón, Arepa y Queso</span><span>$14.50</span></li>
+      <li><span data-es="Chocolate" data-en="Hot Chocolate">Chocolate</span><span>$4.50</span></li>
+      <li><span data-es="Avena Fría o Caliente" data-en="Oatmeal, Hot or Cold">Avena Fría o Caliente</span><span>$4.99</span></li>
+    </ul>
+    <h3 data-es="Mariscos" data-en="Seafood">Mariscos</h3>
+    <ul>
+      <li><span data-es="Pargo Rojo Frito" data-en="Fried Red Snapper">Pargo Rojo Frito</span><span>$36.99</span></li>
+      <li><span data-es="Cazuela de Mariscos" data-en="Seafood Casserole">Cazuela de Mariscos</span><span>$26.69</span></li>
+      <li><span data-es="Camarón al Ajillo" data-en="Garlic Shrimp">Camarón al Ajillo</span><span>$21.46</span></li>
+    </ul>
+    <h3 data-es="Sopa del día" data-en="Soup of the day">Sopa del día</h3>
+    <ul>
+      <li><span data-es="Viernes · Sopa de Tostones" data-en="Friday · Plantain Soup">Viernes · Sopa de Tostones</span><span>$12.99</span></li>
+      <li><span data-es="Sábado · Mondongo" data-en="Saturday · Mondongo">Sábado · Mondongo</span><span>$16.00</span></li>
+      <li><span data-es="Domingo · Sancocho de Gallina" data-en="Sunday · Hen Sancocho">Domingo · Sancocho de Gallina</span><span>$16.00</span></li>
+    </ul>
+    <h3 data-es="Postres" data-en="Desserts">Postres</h3>
+    <ul>
+      <li><span>Tres Leches</span><span>$5.22</span></li>
+      <li><span data-es="Arroz con Leche" data-en="Rice Pudding">Arroz con Leche</span><span>$5.22</span></li>
+      <li><span>Milhojas</span><span>$5.79</span></li>
+      <li><span data-es="Brevas con Arequipe y Queso" data-en="Figs with Arequipe and Cheese">Brevas con Arequipe y Queso</span><span>$5.22</span></li>
+    </ul>
+  </div>
+  <div class="acciones" style="margin-top:28px">
+    <a class="btn btn-rojo" href="https://mesaready.newageprosystem.com/" data-es="Pedir en línea" data-en="Order online">Pedir en línea</a>
+    <a class="btn btn-borde" href="https://www.ubereats.com/store/mi-pueblito-bakery-and-restaurant/JiIwKQP2WA22NOxP70N72Q/" data-es="Ver en Uber Eats" data-en="See on Uber Eats">Ver en Uber Eats</a>
+  </div>
+</div></section>
+
+<section class="banda-verde"><div class="wrap">
+  <h2 data-es="Lo que dicen los clientes" data-en="What customers say">Lo que dicen los clientes</h2>
+  <p class="sub" data-es="Reseñas reales de Google." data-en="Real Google reviews.">Reseñas reales de Google.</p>
+  <div class="grid">
+    <article class="resena" style="color:var(--tinta)"><p class="estrellas">★★★★★</p><p data-es="“Es nuestro lugar de siempre desde hace años para comida latina. Gregory, nuestro mesero, es amable y da un gran servicio. Si buscas cocina colombiana deliciosa, este es EL lugar.”" data-en="“It has been our go-to place for many years for amazing Latin food. Gregory, our server, is kind and gives great customer service. If you are looking for delicious Colombian cuisine, this is THE spot.”">“Es nuestro lugar de siempre desde hace años para comida latina. Gregory, nuestro mesero, es amable y da un gran servicio. Si buscas cocina colombiana deliciosa, este es EL lugar.”</p><footer>Katherine V · Google</footer></article>
+    <article class="resena" style="color:var(--tinta)"><p class="estrellas">★★★★★</p><p data-es="“Un brunch increíble: chocolate caliente con un bloque de queso, calentado de pollo y de carne. Gregory nos atendió excelente: atento, cálido y acogedor.”" data-en="“An amazing breakfast brunch: hot chocolate with a block of cheese, calentado with chicken and with beef. Our server Gregory was excellent: attentive, warm and welcoming.”">“Un brunch increíble: chocolate caliente con un bloque de queso, calentado de pollo y de carne. Gregory nos atendió excelente: atento, cálido y acogedor.”</p><footer>Gurinder S · Google</footer></article>
+    <article class="resena" style="color:var(--tinta)"><p class="estrellas">★★★★★</p><p data-es="“El mejor mofongo con langosta que he comido: delicioso, fresco y con gran sabor. Como ahí desde hace años; de los mejores restaurantes familiares de Tampa.”" data-en="“The best mofongo with lobster I have eaten: delicious, fresh, great flavor. I have been eating there for years; one of the best family restaurants in Tampa.”">“El mejor mofongo con langosta que he comido: delicioso, fresco y con gran sabor. Como ahí desde hace años; de los mejores restaurantes familiares de Tampa.”</p><footer>Daniel C · Google</footer></article>
+  </div>
+</div></section>
+
+<section class="reveal"><div class="wrap visor">
+<h2 data-es="Conoce el local por dentro" data-en="See the place from every angle">Conoce el local por dentro</h2>
+<p class="sub" data-es="Cambia de vista: las vitrinas, el comedor y la fachada, como si estuvieras ahí." data-en="Switch views: the display cases, the dining room and the front, as if you were there.">Cambia de vista: las vitrinas, el comedor y la fachada, como si estuvieras ahí.</p>
+<img class="principal-vista" id="vistaPrincipal" src="imgs/hero-interior-vitrinas.webp" alt="Vista del local de Mi Pueblito">
+<div class="vistas">
+<button class="activo" onclick="verVista(this,'imgs/hero-interior-vitrinas.webp')" aria-label="Vitrinas"><img src="imgs/hero-interior-vitrinas.webp" alt="Vitrinas"></button>
+<button onclick="verVista(this,'imgs/interior-vitrinas-3.webp')" aria-label="Panadería"><img src="imgs/interior-vitrinas-3.webp" alt="Panadería"></button>
+<button onclick="verVista(this,'imgs/interior-comedor.webp')" aria-label="Comedor"><img src="imgs/interior-comedor.webp" alt="Comedor"></button>
+<button onclick="verVista(this,'imgs/exterior-dia.webp')" aria-label="Fachada"><img src="imgs/exterior-dia.webp" alt="Fachada"></button>
+</div></div></section>
+<section id="visita"><div class="wrap visita">
+  <div>
+    <h2 data-es="Visítanos" data-en="Visit us">Visítanos</h2>
+    <p style="margin-bottom:16px">5802 N Armenia Ave, Tampa, FL 33603<br><a href="tel:+18138740770">(813) 874-0770</a></p>
+    <div class="acciones">
+      <a class="btn btn-rojo" href="tel:+18138740770" data-es="Llamar ahora" data-en="Call now">Llamar ahora</a>
+      <a class="btn btn-borde" href="https://www.google.com/maps/search/?api=1&amp;query=Mi+Pueblito+Bakery+5802+N+Armenia+Ave+Tampa+FL" data-es="Cómo llegar" data-en="Get directions">Cómo llegar</a>
+    </div>
+    <div class="galeria" style="margin-top:24px;grid-template-columns:1fr 1fr">
+      <img loading="lazy" src="imgs/interior-comedor.webp" alt="Comedor de Mi Pueblito">
+      <img loading="lazy" src="imgs/exterior-atardecer.webp" alt="Exterior de Mi Pueblito al atardecer">
+    </div>
+  </div>
+  <div>
+    <h2 data-es="Horario" data-en="Hours">Horario</h2>
+    <table>
+      <tr><td data-es="Lunes a jueves" data-en="Monday to Thursday">Lunes a jueves</td><td>6:00 AM – 8:00 PM</td></tr>
+      <tr><td data-es="Viernes y sábado" data-en="Friday &amp; Saturday">Viernes y sábado</td><td>6:00 AM – 9:00 PM</td></tr>
+      <tr><td data-es="Domingo" data-en="Sunday">Domingo</td><td>6:00 AM – 8:00 PM</td></tr>
+    </table>
+    <p style="margin-top:16px" data-es="Abrimos a las 6 de la mañana todos los días: el desayuno colombiano te espera calientico." data-en="We open at 6 every morning: Colombian breakfast is waiting, warm and ready.">Abrimos a las 6 de la mañana todos los días: el desayuno colombiano te espera calientico.</p>
+  </div>
+</div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p class="marca" style="color:#fff">Mi Pueblito</p>
+  <p data-es="Un pedacito de Colombia en la bahía de Tampa · 5802 N Armenia Ave, Tampa, FL 33603 · (813) 874-0770" data-en="A little piece of Colombia in Tampa Bay · 5802 N Armenia Ave, Tampa, FL 33603 · (813) 874-0770">Un pedacito de Colombia en la bahía de Tampa · 5802 N Armenia Ave, Tampa, FL 33603 · (813) 874-0770</p>
+  <div class="pie-links">
+    <a href="https://www.instagram.com/mipueblitotampabay">Instagram</a>
+    <a href="https://facebook.com/mipueblitotampa">Facebook</a>
+    <a href="#" data-es="Privacidad" data-en="Privacy">Privacidad</a>
+    <a href="#" data-es="Términos" data-en="Terms">Términos</a>
+    <a href="#" data-es="Cookies" data-en="Cookies">Cookies</a>
+  </div>
+</div></footer>
+<div class="tricolor"></div>
+<script>
+var lang='es';
+function toggleLang(){
+  lang = lang==='es' ? 'en' : 'es';
+  document.documentElement.lang = lang;
+  document.getElementById('langBtn').textContent = lang==='es' ? 'EN' : 'ES';
+  document.querySelectorAll('[data-es]').forEach(function(el){
+    el.innerHTML = el.getAttribute('data-'+lang);
+  });
+}
+</script>
+<div class="barra-acciones">
+<a class="principal" href="https://mesaready.newageprosystem.com/" data-es="Pedir" data-en="Order">Pedir</a>
+<a href="tel:+18138740770" data-es="Llamar" data-en="Call">Llamar</a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Mi+Pueblito+Bakery+5802+N+Armenia+Ave+Tampa+FL" data-es="Cómo llegar" data-en="Directions">Cómo llegar</a>
+</div>
+<script>
+window.addEventListener('scroll',function(){var d=document.documentElement;var p=d.scrollTop/(d.scrollHeight-d.clientHeight)*100;document.getElementById('barraProgreso').style.width=p+'%'},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('section').forEach(function(s){s.classList.add('reveal');io.observe(s)});
+function verPlato(btn,nombre,precio,texto){document.querySelectorAll('.punto').forEach(function(p){p.classList.remove('activo')});btn.classList.add('activo');document.getElementById('platoNombre').innerHTML=nombre+' · '+precio;document.getElementById('platoTexto').textContent=texto;}
+function verVista(btn,src){document.querySelectorAll('.vistas button').forEach(function(b){b.classList.remove('activo')});btn.classList.add('activo');document.getElementById('vistaPrincipal').src=src;}
+</script>
+</body>
+</html>
