@@ -114,6 +114,30 @@ body{padding-bottom:72px}@media(min-width:768px){body{padding-bottom:0}}
 .visor .vistas button{border:3px solid transparent;background:none;padding:0;cursor:pointer;border-radius:4px}
 .visor .vistas button.activo{border-color:var(--rojo)}
 .visor .vistas img{width:104px;height:72px;object-fit:cover;border-radius:4px;display:block}
+
+/* ===== v4: moderna, de chiva colombiana ===== */
+.patron{height:18px;background:repeating-linear-gradient(45deg,var(--amarillo) 0 18px,var(--rojo) 18px 36px,var(--azul) 36px 54px,var(--verde) 54px 72px)}
+.marquee{background:var(--verde2);color:#FFE9A8;overflow:hidden;white-space:nowrap;padding:12px 0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:.06em}
+.marquee .track{display:inline-block;animation:marq 28s linear infinite}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+.hero .eyebrow{color:#A31F24!important}
+.hero h1{color:var(--verde2)!important;font-size:3rem}
+.hero .nota-google{background:#FFF8EC!important;color:var(--tinta)!important;border:3px solid var(--verde2)!important}
+.hero .nota-google strong{color:#A31F24!important}
+.hero-foto{border:8px solid #fff!important;transform:rotate(1.2deg)}
+.insignia{display:inline-block;background:var(--rojo);color:#fff;font-weight:800;border-radius:999px;padding:8px 18px;transform:rotate(-2deg);margin-bottom:14px}
+.tarjeta{border:none!important;border-top:10px solid var(--amarillo);box-shadow:0 10px 28px rgba(23,58,38,.14);border-radius:14px!important}
+.grid .tarjeta:nth-child(3n+2){border-top-color:var(--rojo)}
+.grid .tarjeta:nth-child(3n){border-top-color:var(--azul)}
+.sabor{display:grid;grid-template-columns:1fr;gap:14px}
+.sabor article{border-radius:14px;padding:22px;color:#fff}
+.sabor article h3{color:#fff;font-size:1.45rem;margin-bottom:6px}
+.sabor .c1{background:var(--rojo)}.sabor .c2{background:var(--azul)}.sabor .c3{background:var(--verde)}
+@media(min-width:768px){.sabor{grid-template-columns:repeat(3,1fr)}.hero h1{font-size:4rem}}
+
+.logo-hero{width:min(330px,85%);border:5px solid #fff;border-radius:10px;transform:rotate(-1.5deg);margin-bottom:18px;box-shadow:0 10px 26px rgba(23,58,38,.25)}
+.logo-cabecera{height:54px;width:auto;border-radius:8px;border:2px solid var(--verde)}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
@@ -126,6 +150,7 @@ body{padding-bottom:72px}@media(min-width:768px){body{padding-bottom:0}}
 <a href="#contenido" style="position:absolute;left:-9999px" onfocus="this.style.left='8px'" onblur="this.style.left='-9999px'">Saltar al contenido</a>
 <div class="tricolor"></div>
 <header><div class="wrap bar">
+  <img class="logo-cabecera" src="imgs/rotulo-logo.webp" alt="Logo de Mi Pueblito Bakery & Restaurant">
   <a class="marca" href="#">Mi Pueblito<small data-es="Bakery &amp; Restaurant · Tampa" data-en="Bakery &amp; Restaurant · Tampa">Bakery &amp; Restaurant · Tampa</small></a>
   <nav>
     <a href="#menu" data-es="Menú" data-en="Menu">Menú</a>
@@ -136,15 +161,16 @@ body{padding-bottom:72px}@media(min-width:768px){body{padding-bottom:0}}
 </div></header>
 
 <main id="contenido">
-<section class="hero" style="background:var(--verde2);color:var(--crema)"><div class="wrap hero-grid">
+<section class="hero" style="background:var(--amarillo);color:var(--tinta)"><div class="wrap hero-grid">
   <div>
-    <p class="eyebrow" data-es="Panadería y restaurante colombiano" data-en="Colombian bakery &amp; restaurant">Panadería y restaurante colombiano</p>
+    <img class="logo-hero" src="imgs/rotulo-logo.webp" alt="Logo oficial de Mi Pueblito: el mapa de Colombia en amarillo con su nombre en rojo y azul">
+    <span class="insignia" data-es="100% colombiano" data-en="100% Colombian">100% colombiano</span><br><p class="eyebrow" style="color:#A31F24" data-es="Panadería y restaurante colombiano" data-en="Colombian bakery &amp; restaurant">Panadería y restaurante colombiano</p>
     <h1 data-es="Un pedacito de Colombia en la bahía de Tampa" data-en="A little piece of Colombia in Tampa Bay">Un pedacito de Colombia en la bahía de Tampa</h1>
     <p data-es="Bandeja paisa bien cargada, calentado como el de la casa, pan bono calientico y chocolate espumoso desde las 6 de la mañana. Porciones grandes, ambiente familiar y sabor que abraza el alma." data-en="A generous bandeja paisa, homemade calentado, warm pan bono and frothy hot chocolate from 6 in the morning. Big portions, family atmosphere and flavor that hugs the soul.">Bandeja paisa bien cargada, calentado como el de la casa, pan bono calientico y chocolate espumoso desde las 6 de la mañana. Porciones grandes, ambiente familiar y sabor que abraza el alma.</p>
     <div class="nota-google" data-es="★ 4.6 en Google · más de 2,000 reseñas de clientes reales" data-en="★ 4.6 on Google · over 2,000 real customer reviews"><strong>★ 4.6 en Google</strong> · más de 2,000 reseñas de clientes reales</div>
     <div class="acciones">
       <a class="btn btn-rojo" href="https://mesaready.newageprosystem.com/" data-es="Pedir en línea" data-en="Order online">Pedir en línea</a>
-      <a class="btn btn-borde" style="border-color:#FFF3D6;color:#FFF3D6" href="tel:+18138740770" data-es="Llamar · (813) 874-0770" data-en="Call · (813) 874-0770">Llamar · (813) 874-0770</a>
+      <a class="btn btn-borde" style="border-color:var(--verde2);color:var(--verde2)" href="tel:+18138740770" data-es="Llamar · (813) 874-0770" data-en="Call · (813) 874-0770">Llamar · (813) 874-0770</a>
     </div>
   </div>
   <div>
@@ -155,6 +181,9 @@ body{padding-bottom:72px}@media(min-width:768px){body{padding-bottom:0}}
     </div>
   </div>
 </div></section>
+<div class="patron"></div>
+<div class="marquee" aria-hidden="true"><span class="track">BANDEJA PAISA ✦ PAN BONO CALIENTICO ✦ BUÑUELOS ✦ CALENTADO ✦ EMPANADAS ✦ CHOCOLATE CON QUESO ✦ SANCOCHO DE GALLINA ✦ AREPA DE CHOCLO ✦ BANDEJA PAISA ✦ PAN BONO CALIENTICO ✦ BUÑUELOS ✦ CALENTADO ✦ EMPANADAS ✦ CHOCOLATE CON QUESO ✦ SANCOCHO DE GALLINA ✦ AREPA DE CHOCLO ✦&nbsp;</span></div>
+
 <section style="padding:28px 0 8px"><div class="wrap">
 <p class="eyebrow" style="color:var(--verde)" data-es="Barra de antojos · recién hechos" data-en="Cravings bar · freshly made">Barra de antojos · recién hechos</p>
 <div class="barra-antojos" style="margin-top:12px">
@@ -255,6 +284,15 @@ body{padding-bottom:72px}@media(min-width:768px){body{padding-bottom:0}}
   </div>
 </div></section>
 
+<section class="reveal"><div class="wrap">
+<h2 data-es="Sabor colombiano de verdad" data-en="Real Colombian flavor">Sabor colombiano de verdad</h2>
+<p class="sub" data-es="No es comida latina genérica: es la tierrita, servida en Armenia Ave." data-en="Not generic Latin food: it is home, served on Armenia Ave.">No es comida latina genérica: es la tierrita, servida en Armenia Ave.</p>
+<div class="sabor">
+<article class="c1"><h3 data-es="Como en la tierrita" data-en="Just like back home">Como en la tierrita</h3><p data-es="Calentado, sancocho y bandeja con el sabor auténtico de casa, el que abraza el alma." data-en="Calentado, sancocho and bandeja with the authentic taste of home.">Calentado, sancocho y bandeja con el sabor auténtico de casa, el que abraza el alma.</p></article>
+<article class="c2"><h3 data-es="Café y chocolate" data-en="Coffee and chocolate">Café y chocolate</h3><p data-es="Chocolate espumoso con su bloque de queso y café con leche desde las 6 de la mañana." data-en="Frothy chocolate with its block of cheese and café con leche from 6 in the morning.">Chocolate espumoso con su bloque de queso y café con leche desde las 6 de la mañana.</p></article>
+<article class="c3"><h3 data-es="Porciones de pueblo" data-en="Small-town portions">Porciones de pueblo</h3><p data-es="Aquí se sirve grande, para compartir: picadas y parrilladas que lo tienen TODO." data-en="Here we serve big, for sharing: picadas and grill platters that have EVERYTHING.">Aquí se sirve grande, para compartir: picadas y parrilladas que lo tienen TODO.</p></article>
+</div></div></section>
+<div class="patron"></div>
 <section class="banda-verde"><div class="wrap">
   <h2 data-es="Lo que dicen los clientes" data-en="What customers say">Lo que dicen los clientes</h2>
   <p class="sub" data-es="Reseñas reales de Google." data-en="Real Google reviews.">Reseñas reales de Google.</p>
