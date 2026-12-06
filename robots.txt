@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lmanzano86-ui.github.io/demo-mi-pueblito-bakery/sitemap.xml
