@@ -156,6 +156,20 @@ body{background-image:repeating-linear-gradient(45deg,rgba(33,78,51,.025) 0 6px,
 .logo-hero{background:transparent!important}
 .logo-hero{box-shadow:none!important;border-radius:0!important;background:transparent!important;border:none!important}
 .logo-cabecera{background:transparent!important;border:none!important;border-radius:0!important;padding:0!important;box-shadow:none!important;height:52px!important}
+
+/* ===== v6: el caminito del pueblito ===== */
+body{background:linear-gradient(180deg,#2E5B3E,#21452E 40%,#1B3A26)}
+main{position:relative}
+.camino-fondo{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main section{position:relative;z-index:1;background:transparent!important}
+main section .wrap{background:var(--crema);color:var(--tinta);border-radius:14px;padding:28px 24px;box-shadow:0 14px 34px rgba(10,30,18,.4);border:3px solid #6B4226;margin-top:30px;margin-bottom:30px;max-width:940px}
+main section:nth-of-type(even) .wrap{margin-left:auto;margin-right:6px;transform:rotate(.3deg)}
+main section:nth-of-type(odd) .wrap{margin-right:auto;margin-left:6px;transform:rotate(-.3deg)}
+main section.hero .wrap{background:transparent;border:none;box-shadow:none;max-width:1140px;margin:0 auto;transform:none;padding:64px 20px 54px}
+main .wrap .sec-titulo{background:repeating-linear-gradient(90deg,#6B4226 0 70px,#75502F 70px 140px);color:#FFF3D6!important;padding:10px 20px;border-radius:8px;border:3px solid #4A2C15;display:inline-block;transform:rotate(-1.2deg);box-shadow:0 6px 14px rgba(10,30,18,.3)}
+main section:nth-of-type(even) .wrap .sec-titulo{transform:rotate(1.2deg)}
+main .wrap h3{color:var(--verde)}
+@media(max-width:640px){main section .wrap{margin-left:0!important;margin-right:0!important;transform:none}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
@@ -178,6 +192,8 @@ body{background-image:repeating-linear-gradient(45deg,rgba(33,78,51,.025) 0 6px,
 </div></header>
 
 <main id="contenido">
+<svg class="camino-fondo" viewBox="0 0 100 1200" preserveAspectRatio="none" aria-hidden="true"><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#7C4A26" stroke-width="11"/><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#A9743F" stroke-width="8"/><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#E9CD8A" stroke-width="1.1" stroke-dasharray="7 9"/></svg>
+
 <section class="hero" style="background:var(--verde2);color:var(--crema)"><div class="wrap hero-grid">
   <div>
     <img class="logo-hero" src="imgs/logo.png" alt="Logo oficial de Mi Pueblito: el mapa de Colombia en amarillo, la capillita del pueblo y su nombre en rojo y azul">
