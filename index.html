@@ -170,6 +170,16 @@ main .wrap .sec-titulo{background:repeating-linear-gradient(90deg,#6B4226 0 70px
 main section:nth-of-type(even) .wrap .sec-titulo{transform:rotate(1.2deg)}
 main .wrap h3{color:var(--verde)}
 @media(max-width:640px){main section .wrap{margin-left:0!important;margin-right:0!important;transform:none}}
+
+/* ===== v6.1: el caminito, fondo de toda la página ===== */
+.camino-fondo{position:fixed;inset:0;width:100%;height:100dvh;z-index:0}
+header,main,footer{position:relative;z-index:1}
+main section .wrap{margin-top:44px;margin-bottom:44px}
+@media(max-width:640px){
+ main section .wrap{max-width:92%;transform:none}
+ main section:nth-of-type(odd) .wrap{margin-right:auto!important;margin-left:0!important}
+ main section:nth-of-type(even) .wrap{margin-left:auto!important;margin-right:0!important}
+}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
@@ -181,6 +191,8 @@ main .wrap h3{color:var(--verde)}
 <script>document.documentElement.classList.add("js")</script>
 <a href="#contenido" style="position:absolute;left:-9999px" onfocus="this.style.left='8px'" onblur="this.style.left='-9999px'">Saltar al contenido</a>
 <div class="tricolor"></div>
+<svg class="camino-fondo" viewBox="0 0 100 1200" preserveAspectRatio="none" aria-hidden="true"><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#7C4A26" stroke-width="11"/><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#A9743F" stroke-width="8"/><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#E9CD8A" stroke-width="1.1" stroke-dasharray="7 9"/></svg>
+
 <header><div class="wrap bar">
   <img class="logo-cabecera" src="imgs/logo.png" alt="Logo de Mi Pueblito Bakery & Restaurant">
   <nav>
@@ -192,7 +204,6 @@ main .wrap h3{color:var(--verde)}
 </div></header>
 
 <main id="contenido">
-<svg class="camino-fondo" viewBox="0 0 100 1200" preserveAspectRatio="none" aria-hidden="true"><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#7C4A26" stroke-width="11"/><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#A9743F" stroke-width="8"/><path d="M50,0 C18,140 84,280 50,430 C16,580 86,730 44,890 C14,1020 62,1120 50,1200" fill="none" stroke="#E9CD8A" stroke-width="1.1" stroke-dasharray="7 9"/></svg>
 
 <section class="hero" style="background:var(--verde2);color:var(--crema)"><div class="wrap hero-grid">
   <div>
