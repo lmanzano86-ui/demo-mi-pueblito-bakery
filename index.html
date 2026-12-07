@@ -201,17 +201,19 @@ main section .wrap{
 .campestre{color:var(--amarillo)!important}
 .hero .campestre{color:var(--amarillo)!important}
 
-/* ===== v7.2: el texto del hero se lee sobre el fondo ===== */
-.hero .wrap{position:relative;isolation:isolate}
-.hero .wrap::before{content:"";position:absolute;inset:-10px -14px;z-index:0;background:radial-gradient(ellipse 90% 80% at 32% 42%,rgba(11,30,18,.78),rgba(11,30,18,.45) 55%,rgba(11,30,18,0) 78%);border-radius:24px}
-.hero .wrap>*{position:relative;z-index:1}
-.hero h1{text-shadow:0 2px 16px rgba(8,24,13,.9),0 1px 3px rgba(8,24,13,.95)}
-.hero p,.hero .eyebrow{text-shadow:0 1px 10px rgba(8,24,13,.92),0 1px 2px rgba(8,24,13,.95)}
-.hero p{font-weight:600}
 
 /* ===== v7.3: más letras que no se veían ===== */
 .hero .btn-borde{background:rgba(13,32,20,.55);text-shadow:0 1px 6px rgba(8,24,13,.85)}
 .estrellas{color:#C07F0A!important}
+
+/* ===== v7.4: el contraste lo lleva el TEXTO, no el fondo (armonía en toda la página) ===== */
+.hero h1{text-shadow:0 2px 3px rgba(8,24,13,.95),0 0 22px rgba(8,24,13,.55)}
+.hero p,.hero .eyebrow,.hero .campestre{text-shadow:0 1px 3px rgba(8,24,13,.95),0 0 14px rgba(8,24,13,.5)}
+.hero p{font-weight:600}
+main section .wrap h2,main section .wrap h3{color:var(--verde)}
+main section .wrap p,main section .wrap li,main section .wrap .sub{color:#3A2A1C}
+main section .wrap .sec-kicker,main section .wrap .eyebrow{color:#A01C24}
+.carta li b,.carta li span:last-child{color:var(--verde);font-weight:700}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
